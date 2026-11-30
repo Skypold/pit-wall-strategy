@@ -1,0 +1,230 @@
+{
+  "source": "FastF1",
+  "version": 5,
+  "annee": 2026,
+  "grand_prix": "Miami Grand Prix",
+  "lieu": "Miami Gardens",
+  "tours": 57,
+  "base": 91.095,
+  "carburant_s_par_kg": 0.023,
+  "pneu_reference": "M",
+  "pneus": {
+    "M": {
+      "ecart_vs_reference": 0.0,
+      "usure_par_tour": 0.0426,
+      "vie_observee_tours": 39,
+      "tours_mesures": 201
+    },
+    "H": {
+      "ecart_vs_reference": 0.173,
+      "usure_par_tour": 0.0502,
+      "vie_observee_tours": 48,
+      "tours_mesures": 312
+    }
+  },
+  "pneus_trop_peu_de_tours": [
+    "S"
+  ],
+  "mise_en_temperature_s": -0.353,
+  "gain_piste_10_premiers_tours_s": 0.1,
+  "air_sale_s": 0.215,
+  "perte_stands": 19.14,
+  "precision_rmse_s": 0.269,
+  "tours_utilises": 513,
+  "tours_air_sale": 140,
+  "pilotes_reference": [
+    "ANT",
+    "NOR",
+    "PIA",
+    "RUS",
+    "VER"
+  ],
+  "neutralisations": {
+    "tours_safety_car": 6,
+    "tours_vsc": 0,
+    "drapeau_rouge": false,
+    "par_tour": "NNNNNSSSSSSNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN"
+  },
+  "strategies": [
+    {
+      "pilote": "ANT",
+      "position": 1,
+      "equipe": "Mercedes",
+      "relais": [
+        {
+          "c": "M",
+          "len": 26
+        },
+        {
+          "c": "H",
+          "len": 31
+        }
+      ]
+    },
+    {
+      "pilote": "NOR",
+      "position": 2,
+      "equipe": "McLaren",
+      "relais": [
+        {
+          "c": "M",
+          "len": 27
+        },
+        {
+          "c": "H",
+          "len": 30
+        }
+      ]
+    },
+    {
+      "pilote": "PIA",
+      "position": 3,
+      "equipe": "McLaren",
+      "relais": [
+        {
+          "c": "M",
+          "len": 28
+        },
+        {
+          "c": "H",
+          "len": 29
+        }
+      ]
+    },
+    {
+      "pilote": "RUS",
+      "position": 4,
+      "equipe": "Mercedes",
+      "relais": [
+        {
+          "c": "M",
+          "len": 20
+        },
+        {
+          "c": "H",
+          "len": 37
+        }
+      ]
+    },
+    {
+      "pilote": "VER",
+      "position": 5,
+      "equipe": "Red Bull Racing",
+      "relais": [
+        {
+          "c": "M",
+          "len": 6
+        },
+        {
+          "c": "H",
+          "len": 51
+        }
+      ]
+    },
+    {
+      "pilote": "LEC",
+      "position": 6,
+      "equipe": "Ferrari",
+      "relais": [
+        {
+          "c": "M",
+          "len": 21
+        },
+        {
+          "c": "H",
+          "len": 36
+        }
+      ]
+    },
+    {
+      "pilote": "HAM",
+      "position": 7,
+      "equipe": "Ferrari",
+      "relais": [
+        {
+          "c": "M",
+          "len": 27
+        },
+        {
+          "c": "H",
+          "len": 30
+        }
+      ]
+    },
+    {
+      "pilote": "COL",
+      "position": 8,
+      "equipe": "Alpine",
+      "relais": [
+        {
+          "c": "M",
+          "len": 31
+        },
+        {
+          "c": "H",
+          "len": 26
+        }
+      ]
+    },
+    {
+      "pilote": "SAI",
+      "position": 9,
+      "equipe": "Williams",
+      "relais": [
+        {
+          "c": "M",
+          "len": 28
+        },
+        {
+          "c": "H",
+          "len": 29
+        }
+      ]
+    },
+    {
+      "pilote": "ALB",
+      "position": 10,
+      "equipe": "Williams",
+      "relais": [
+        {
+          "c": "M",
+          "len": 27
+        },
+        {
+          "c": "H",
+          "len": 30
+        }
+      ]
+    }
+  ],
+  "meteo": {
+    "air": 27.7,
+    "piste": 38.3,
+    "pluie": false
+  },
+  "fin_piste_humide": 0,
+  "alertes": [],
+  "remarques": [],
+  "fiable": true,
+  "validation": {
+    "vainqueur": "ANT",
+    "strategies_comparees": 10,
+    "optimum": "H-M",
+    "optimum_tours": [
+      24
+    ],
+    "ecart_vainqueur_s": 2.05,
+    "meilleure_strategie_reelle": "COL",
+    "ecart_meilleure_reelle_s": 0.12,
+    "rang_vainqueur": 7,
+    "optimum_neutralisations": "H-M-M",
+    "optimum_tours_neutralisations": [
+      10,
+      33
+    ],
+    "ecart_vainqueur_s_neutralisations": 7.16,
+    "meilleure_strategie_reelle_neutralisations": "COL",
+    "ecart_meilleure_reelle_s_neutralisations": 5.23,
+    "rang_vainqueur_neutralisations": 7
+  }
+}

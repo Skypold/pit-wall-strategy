@@ -1,0 +1,227 @@
+{
+  "source": "FastF1",
+  "version": 5,
+  "annee": 2026,
+  "grand_prix": "Japanese Grand Prix",
+  "lieu": "Suzuka",
+  "tours": 53,
+  "base": 91.508,
+  "carburant_s_par_kg": 0.0379,
+  "pneu_reference": "M",
+  "pneus": {
+    "M": {
+      "ecart_vs_reference": 0.0,
+      "usure_par_tour": 0.0439,
+      "vie_observee_tours": 25,
+      "tours_mesures": 260
+    },
+    "H": {
+      "ecart_vs_reference": -0.086,
+      "usure_par_tour": 0.0527,
+      "vie_observee_tours": 37,
+      "tours_mesures": 296
+    }
+  },
+  "pneus_trop_peu_de_tours": [],
+  "mise_en_temperature_s": 0.175,
+  "gain_piste_10_premiers_tours_s": -0.55,
+  "air_sale_s": 0.14,
+  "perte_stands": 24.01,
+  "precision_rmse_s": 0.273,
+  "tours_utilises": 556,
+  "tours_air_sale": 325,
+  "pilotes_reference": [
+    "ANT",
+    "PIA",
+    "LEC",
+    "RUS",
+    "NOR"
+  ],
+  "neutralisations": {
+    "tours_safety_car": 6,
+    "tours_vsc": 0,
+    "drapeau_rouge": false,
+    "par_tour": "NNNNNNNNNNNNNNNNNNNNNSSSSSSNNNNNNNNNNNNNNNNNNNNNNNNNN"
+  },
+  "strategies": [
+    {
+      "pilote": "ANT",
+      "position": 1,
+      "equipe": "Mercedes",
+      "relais": [
+        {
+          "c": "M",
+          "len": 22
+        },
+        {
+          "c": "H",
+          "len": 31
+        }
+      ]
+    },
+    {
+      "pilote": "PIA",
+      "position": 2,
+      "equipe": "McLaren",
+      "relais": [
+        {
+          "c": "M",
+          "len": 18
+        },
+        {
+          "c": "H",
+          "len": 35
+        }
+      ]
+    },
+    {
+      "pilote": "LEC",
+      "position": 3,
+      "equipe": "Ferrari",
+      "relais": [
+        {
+          "c": "M",
+          "len": 17
+        },
+        {
+          "c": "H",
+          "len": 36
+        }
+      ]
+    },
+    {
+      "pilote": "RUS",
+      "position": 4,
+      "equipe": "Mercedes",
+      "relais": [
+        {
+          "c": "M",
+          "len": 21
+        },
+        {
+          "c": "H",
+          "len": 32
+        }
+      ]
+    },
+    {
+      "pilote": "NOR",
+      "position": 5,
+      "equipe": "McLaren",
+      "relais": [
+        {
+          "c": "M",
+          "len": 16
+        },
+        {
+          "c": "H",
+          "len": 37
+        }
+      ]
+    },
+    {
+      "pilote": "HAM",
+      "position": 6,
+      "equipe": "Ferrari",
+      "relais": [
+        {
+          "c": "M",
+          "len": 22
+        },
+        {
+          "c": "H",
+          "len": 31
+        }
+      ]
+    },
+    {
+      "pilote": "GAS",
+      "position": 7,
+      "equipe": "Alpine",
+      "relais": [
+        {
+          "c": "M",
+          "len": 22
+        },
+        {
+          "c": "H",
+          "len": 31
+        }
+      ]
+    },
+    {
+      "pilote": "VER",
+      "position": 8,
+      "equipe": "Red Bull Racing",
+      "relais": [
+        {
+          "c": "M",
+          "len": 22
+        },
+        {
+          "c": "H",
+          "len": 31
+        }
+      ]
+    },
+    {
+      "pilote": "LAW",
+      "position": 9,
+      "equipe": "Racing Bulls",
+      "relais": [
+        {
+          "c": "M",
+          "len": 22
+        },
+        {
+          "c": "H",
+          "len": 31
+        }
+      ]
+    },
+    {
+      "pilote": "OCO",
+      "position": 10,
+      "equipe": "Haas F1 Team",
+      "relais": [
+        {
+          "c": "M",
+          "len": 19
+        },
+        {
+          "c": "H",
+          "len": 34
+        }
+      ]
+    }
+  ],
+  "meteo": {
+    "air": 18.4,
+    "piste": 32.5,
+    "pluie": false
+  },
+  "fin_piste_humide": 0,
+  "alertes": [],
+  "remarques": [],
+  "fiable": true,
+  "validation": {
+    "vainqueur": "ANT",
+    "strategies_comparees": 10,
+    "optimum": "M-H",
+    "optimum_tours": [
+      28
+    ],
+    "ecart_vainqueur_s": 1.73,
+    "meilleure_strategie_reelle": "ANT",
+    "ecart_meilleure_reelle_s": 1.73,
+    "rang_vainqueur": 1,
+    "optimum_neutralisations": "H-M",
+    "optimum_tours_neutralisations": [
+      26
+    ],
+    "ecart_vainqueur_s_neutralisations": 6.29,
+    "meilleure_strategie_reelle_neutralisations": "ANT",
+    "ecart_meilleure_reelle_s_neutralisations": 6.29,
+    "rang_vainqueur_neutralisations": 1
+  }
+}

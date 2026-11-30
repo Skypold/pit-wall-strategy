@@ -1,0 +1,231 @@
+{
+  "source": "FastF1",
+  "version": 5,
+  "annee": 2026,
+  "grand_prix": "Chinese Grand Prix",
+  "lieu": "Shanghai",
+  "tours": 56,
+  "base": 94.257,
+  "carburant_s_par_kg": 0.0359,
+  "pneu_reference": "M",
+  "pneus": {
+    "M": {
+      "ecart_vs_reference": 0.0,
+      "usure_par_tour": 0.1096,
+      "vie_observee_tours": 16,
+      "tours_mesures": 78
+    },
+    "H": {
+      "ecart_vs_reference": 0.221,
+      "usure_par_tour": 0.0333,
+      "vie_observee_tours": 47,
+      "tours_mesures": 393
+    }
+  },
+  "pneus_trop_peu_de_tours": [],
+  "mise_en_temperature_s": 0.168,
+  "gain_piste_10_premiers_tours_s": 0.16,
+  "air_sale_s": 0.468,
+  "perte_stands": 26.22,
+  "precision_rmse_s": 0.283,
+  "tours_utilises": 471,
+  "tours_air_sale": 167,
+  "pilotes_reference": [
+    "ANT",
+    "RUS",
+    "HAM",
+    "LEC",
+    "BEA"
+  ],
+  "neutralisations": {
+    "tours_safety_car": 4,
+    "tours_vsc": 0,
+    "drapeau_rouge": false,
+    "par_tour": "NNNNNNNNNSSSSNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN"
+  },
+  "strategies": [
+    {
+      "pilote": "ANT",
+      "position": 1,
+      "equipe": "Mercedes",
+      "relais": [
+        {
+          "c": "M",
+          "len": 10
+        },
+        {
+          "c": "H",
+          "len": 46
+        }
+      ]
+    },
+    {
+      "pilote": "RUS",
+      "position": 2,
+      "equipe": "Mercedes",
+      "relais": [
+        {
+          "c": "M",
+          "len": 10
+        },
+        {
+          "c": "H",
+          "len": 46
+        }
+      ]
+    },
+    {
+      "pilote": "HAM",
+      "position": 3,
+      "equipe": "Ferrari",
+      "relais": [
+        {
+          "c": "M",
+          "len": 10
+        },
+        {
+          "c": "H",
+          "len": 46
+        }
+      ]
+    },
+    {
+      "pilote": "LEC",
+      "position": 4,
+      "equipe": "Ferrari",
+      "relais": [
+        {
+          "c": "M",
+          "len": 10
+        },
+        {
+          "c": "H",
+          "len": 46
+        }
+      ]
+    },
+    {
+      "pilote": "BEA",
+      "position": 5,
+      "equipe": "Haas F1 Team",
+      "relais": [
+        {
+          "c": "M",
+          "len": 10
+        },
+        {
+          "c": "H",
+          "len": 46
+        }
+      ]
+    },
+    {
+      "pilote": "GAS",
+      "position": 6,
+      "equipe": "Alpine",
+      "relais": [
+        {
+          "c": "M",
+          "len": 10
+        },
+        {
+          "c": "H",
+          "len": 46
+        }
+      ]
+    },
+    {
+      "pilote": "LAW",
+      "position": 7,
+      "equipe": "Racing Bulls",
+      "relais": [
+        {
+          "c": "M",
+          "len": 9
+        },
+        {
+          "c": "H",
+          "len": 47
+        }
+      ]
+    },
+    {
+      "pilote": "HAD",
+      "position": 8,
+      "equipe": "Red Bull Racing",
+      "relais": [
+        {
+          "c": "S",
+          "len": 1
+        },
+        {
+          "c": "H",
+          "len": 9
+        },
+        {
+          "c": "H",
+          "len": 46
+        }
+      ]
+    },
+    {
+      "pilote": "SAI",
+      "position": 9,
+      "equipe": "Williams",
+      "relais": [
+        {
+          "c": "M",
+          "len": 9
+        },
+        {
+          "c": "H",
+          "len": 46
+        }
+      ]
+    },
+    {
+      "pilote": "COL",
+      "position": 10,
+      "equipe": "Alpine",
+      "relais": [
+        {
+          "c": "H",
+          "len": 32
+        },
+        {
+          "c": "M",
+          "len": 23
+        }
+      ]
+    }
+  ],
+  "meteo": {
+    "air": 15.3,
+    "piste": 21.4,
+    "pluie": false
+  },
+  "fin_piste_humide": 0,
+  "alertes": [],
+  "remarques": [],
+  "fiable": true,
+  "validation": {
+    "vainqueur": "ANT",
+    "strategies_comparees": 9,
+    "optimum": "H-M",
+    "optimum_tours": [
+      41
+    ],
+    "ecart_vainqueur_s": 1.69,
+    "meilleure_strategie_reelle": "ANT",
+    "ecart_meilleure_reelle_s": 1.69,
+    "rang_vainqueur": 1,
+    "optimum_neutralisations": "M-H",
+    "optimum_tours_neutralisations": [
+      12
+    ],
+    "ecart_vainqueur_s_neutralisations": 2.86,
+    "meilleure_strategie_reelle_neutralisations": "ANT",
+    "ecart_meilleure_reelle_s_neutralisations": 2.86,
+    "rang_vainqueur_neutralisations": 1
+  }
+}

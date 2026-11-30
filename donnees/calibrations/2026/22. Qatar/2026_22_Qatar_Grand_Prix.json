@@ -1,0 +1,267 @@
+{
+  "source": "FastF1",
+  "version": 5,
+  "annee": 2026,
+  "grand_prix": "Qatar Grand Prix",
+  "lieu": "Lusail",
+  "tours": 57,
+  "base": 85.531,
+  "carburant_s_par_kg": 0.0321,
+  "pneu_reference": "M",
+  "pneus": {
+    "M": {
+      "ecart_vs_reference": 0.0,
+      "usure_par_tour": 0.084,
+      "vie_observee_tours": 24,
+      "tours_mesures": 176
+    },
+    "H": {
+      "ecart_vs_reference": 0.099,
+      "usure_par_tour": 0.0452,
+      "vie_observee_tours": 26,
+      "tours_mesures": 453
+    }
+  },
+  "pneus_trop_peu_de_tours": [],
+  "mise_en_temperature_s": -0.249,
+  "gain_piste_10_premiers_tours_s": 0.31,
+  "air_sale_s": 0.404,
+  "perte_stands": 27.55,
+  "precision_rmse_s": 0.37,
+  "tours_utilises": 629,
+  "tours_air_sale": 147,
+  "pilotes_reference": [
+    "ANT",
+    "RUS",
+    "PIA",
+    "VER",
+    "NOR"
+  ],
+  "neutralisations": {
+    "tours_safety_car": 0,
+    "tours_vsc": 2,
+    "drapeau_rouge": false,
+    "par_tour": "NNNNNNNNNNVVNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN"
+  },
+  "strategies": [
+    {
+      "pilote": "ANT",
+      "position": 1,
+      "equipe": "Mercedes",
+      "relais": [
+        {
+          "c": "M",
+          "len": 11
+        },
+        {
+          "c": "H",
+          "len": 24
+        },
+        {
+          "c": "H",
+          "len": 22
+        }
+      ]
+    },
+    {
+      "pilote": "RUS",
+      "position": 2,
+      "equipe": "Mercedes",
+      "relais": [
+        {
+          "c": "M",
+          "len": 11
+        },
+        {
+          "c": "H",
+          "len": 23
+        },
+        {
+          "c": "H",
+          "len": 23
+        }
+      ]
+    },
+    {
+      "pilote": "PIA",
+      "position": 3,
+      "equipe": "McLaren",
+      "relais": [
+        {
+          "c": "M",
+          "len": 11
+        },
+        {
+          "c": "H",
+          "len": 22
+        },
+        {
+          "c": "M",
+          "len": 24
+        }
+      ]
+    },
+    {
+      "pilote": "VER",
+      "position": 4,
+      "equipe": "Red Bull Racing",
+      "relais": [
+        {
+          "c": "M",
+          "len": 11
+        },
+        {
+          "c": "H",
+          "len": 20
+        },
+        {
+          "c": "H",
+          "len": 26
+        }
+      ]
+    },
+    {
+      "pilote": "NOR",
+      "position": 5,
+      "equipe": "McLaren",
+      "relais": [
+        {
+          "c": "M",
+          "len": 11
+        },
+        {
+          "c": "H",
+          "len": 27
+        },
+        {
+          "c": "M",
+          "len": 19
+        }
+      ]
+    },
+    {
+      "pilote": "HAM",
+      "position": 6,
+      "equipe": "Ferrari",
+      "relais": [
+        {
+          "c": "M",
+          "len": 16
+        },
+        {
+          "c": "H",
+          "len": 21
+        },
+        {
+          "c": "H",
+          "len": 20
+        }
+      ]
+    },
+    {
+      "pilote": "LEC",
+      "position": 7,
+      "equipe": "Ferrari",
+      "relais": [
+        {
+          "c": "M",
+          "len": 15
+        },
+        {
+          "c": "H",
+          "len": 15
+        },
+        {
+          "c": "H",
+          "len": 27
+        }
+      ]
+    },
+    {
+      "pilote": "HAD",
+      "position": 8,
+      "equipe": "Red Bull Racing",
+      "relais": [
+        {
+          "c": "M",
+          "len": 11
+        },
+        {
+          "c": "H",
+          "len": 20
+        },
+        {
+          "c": "H",
+          "len": 26
+        }
+      ]
+    },
+    {
+      "pilote": "LAW",
+      "position": 9,
+      "equipe": "Racing Bulls",
+      "relais": [
+        {
+          "c": "M",
+          "len": 16
+        },
+        {
+          "c": "H",
+          "len": 15
+        },
+        {
+          "c": "H",
+          "len": 25
+        }
+      ]
+    },
+    {
+      "pilote": "BOR",
+      "position": 10,
+      "equipe": "Audi",
+      "relais": [
+        {
+          "c": "M",
+          "len": 9
+        },
+        {
+          "c": "H",
+          "len": 21
+        },
+        {
+          "c": "M",
+          "len": 26
+        }
+      ]
+    }
+  ],
+  "meteo": {
+    "air": 25.1,
+    "piste": 28.3,
+    "pluie": false
+  },
+  "fin_piste_humide": 0,
+  "alertes": [],
+  "remarques": [],
+  "fiable": true,
+  "validation": {
+    "vainqueur": "ANT",
+    "strategies_comparees": 10,
+    "optimum": "M-H",
+    "optimum_tours": [
+      21
+    ],
+    "ecart_vainqueur_s": 9.96,
+    "meilleure_strategie_reelle": "RUS",
+    "ecart_meilleure_reelle_s": 9.92,
+    "rang_vainqueur": 1,
+    "optimum_neutralisations": "M-H",
+    "optimum_tours_neutralisations": [
+      11
+    ],
+    "ecart_vainqueur_s_neutralisations": 3.5,
+    "meilleure_strategie_reelle_neutralisations": "RUS",
+    "ecart_meilleure_reelle_s_neutralisations": 3.46,
+    "rang_vainqueur_neutralisations": 1
+  }
+}

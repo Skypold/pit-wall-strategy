@@ -1,0 +1,315 @@
+{
+  "source": "FastF1",
+  "version": 5,
+  "annee": 2026,
+  "grand_prix": "Dutch Grand Prix",
+  "lieu": "Zandvoort",
+  "tours": 72,
+  "base": 73.653,
+  "carburant_s_par_kg": 0.035,
+  "pneu_reference": "S",
+  "pneus": {
+    "S": {
+      "ecart_vs_reference": 0.0,
+      "usure_par_tour": 0.0747,
+      "vie_observee_tours": 31,
+      "tours_mesures": 168
+    },
+    "M": {
+      "ecart_vs_reference": -0.141,
+      "usure_par_tour": 0.0823,
+      "vie_observee_tours": 30,
+      "tours_mesures": 127
+    },
+    "H": {
+      "ecart_vs_reference": 0.167,
+      "usure_par_tour": 0.0644,
+      "vie_observee_tours": 32,
+      "tours_mesures": 264
+    }
+  },
+  "pneus_trop_peu_de_tours": [],
+  "mise_en_temperature_s": -0.068,
+  "gain_piste_10_premiers_tours_s": 0.46,
+  "air_sale_s": 0.343,
+  "perte_stands": 19.53,
+  "precision_rmse_s": 0.325,
+  "tours_utilises": 559,
+  "tours_air_sale": 181,
+  "pilotes_reference": [
+    "NOR",
+    "ANT",
+    "RUS",
+    "HAM",
+    "LEC"
+  ],
+  "neutralisations": {
+    "tours_safety_car": 0,
+    "tours_vsc": 4,
+    "drapeau_rouge": true,
+    "par_tour": "NRNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNVVVNNNNNNNNNNNNVNN"
+  },
+  "strategies": [
+    {
+      "pilote": "NOR",
+      "position": 1,
+      "equipe": "McLaren",
+      "relais": [
+        {
+          "c": "M",
+          "len": 2
+        },
+        {
+          "c": "S",
+          "len": 19
+        },
+        {
+          "c": "H",
+          "len": 26
+        },
+        {
+          "c": "H",
+          "len": 25
+        }
+      ]
+    },
+    {
+      "pilote": "ANT",
+      "position": 2,
+      "equipe": "Mercedes",
+      "relais": [
+        {
+          "c": "M",
+          "len": 2
+        },
+        {
+          "c": "M",
+          "len": 19
+        },
+        {
+          "c": "H",
+          "len": 19
+        },
+        {
+          "c": "H",
+          "len": 16
+        },
+        {
+          "c": "S",
+          "len": 16
+        }
+      ]
+    },
+    {
+      "pilote": "RUS",
+      "position": 3,
+      "equipe": "Mercedes",
+      "relais": [
+        {
+          "c": "M",
+          "len": 2
+        },
+        {
+          "c": "M",
+          "len": 15
+        },
+        {
+          "c": "H",
+          "len": 23
+        },
+        {
+          "c": "H",
+          "len": 32
+        }
+      ]
+    },
+    {
+      "pilote": "HAM",
+      "position": 4,
+      "equipe": "Ferrari",
+      "relais": [
+        {
+          "c": "S",
+          "len": 2
+        },
+        {
+          "c": "S",
+          "len": 23
+        },
+        {
+          "c": "H",
+          "len": 30
+        },
+        {
+          "c": "S",
+          "len": 17
+        }
+      ]
+    },
+    {
+      "pilote": "LEC",
+      "position": 5,
+      "equipe": "Ferrari",
+      "relais": [
+        {
+          "c": "S",
+          "len": 2
+        },
+        {
+          "c": "S",
+          "len": 19
+        },
+        {
+          "c": "M",
+          "len": 22
+        },
+        {
+          "c": "H",
+          "len": 12
+        },
+        {
+          "c": "S",
+          "len": 17
+        }
+      ]
+    },
+    {
+      "pilote": "PIA",
+      "position": 6,
+      "equipe": "McLaren",
+      "relais": [
+        {
+          "c": "M",
+          "len": 2
+        },
+        {
+          "c": "H",
+          "len": 16
+        },
+        {
+          "c": "H",
+          "len": 26
+        },
+        {
+          "c": "S",
+          "len": 11
+        },
+        {
+          "c": "S",
+          "len": 17
+        }
+      ]
+    },
+    {
+      "pilote": "LAW",
+      "position": 7,
+      "equipe": "Red Bull Racing",
+      "relais": [
+        {
+          "c": "S",
+          "len": 2
+        },
+        {
+          "c": "S",
+          "len": 19
+        },
+        {
+          "c": "M",
+          "len": 26
+        },
+        {
+          "c": "M",
+          "len": 25
+        }
+      ]
+    },
+    {
+      "pilote": "HUL",
+      "position": 8,
+      "equipe": "Audi",
+      "relais": [
+        {
+          "c": "S",
+          "len": 2
+        },
+        {
+          "c": "S",
+          "len": 17
+        },
+        {
+          "c": "S",
+          "len": 29
+        },
+        {
+          "c": "H",
+          "len": 23
+        }
+      ]
+    },
+    {
+      "pilote": "ALO",
+      "position": 9,
+      "equipe": "Aston Martin",
+      "relais": [
+        {
+          "c": "S",
+          "len": 2
+        },
+        {
+          "c": "S",
+          "len": 32
+        },
+        {
+          "c": "H",
+          "len": 37
+        }
+      ]
+    },
+    {
+      "pilote": "GAS",
+      "position": 10,
+      "equipe": "Alpine",
+      "relais": [
+        {
+          "c": "M",
+          "len": 2
+        },
+        {
+          "c": "M",
+          "len": 16
+        },
+        {
+          "c": "H",
+          "len": 28
+        },
+        {
+          "c": "M",
+          "len": 25
+        }
+      ]
+    }
+  ],
+  "meteo": {
+    "air": 19.0,
+    "piste": 33.7,
+    "pluie": true
+  },
+  "fin_piste_humide": 0,
+  "alertes": [],
+  "remarques": [],
+  "fiable": true,
+  "validation": {
+    "vainqueur": "NOR",
+    "strategies_comparees": 10,
+    "optimum": "S-M-M",
+    "optimum_tours": [
+      24,
+      48
+    ],
+    "ecart_vainqueur_s": 21.59,
+    "meilleure_strategie_reelle": "LAW",
+    "ecart_meilleure_reelle_s": 17.35,
+    "rang_vainqueur": 3,
+    "avec_neutralisations": "non calculé : drapeau rouge (changement de pneus gratuit)"
+  }
+}

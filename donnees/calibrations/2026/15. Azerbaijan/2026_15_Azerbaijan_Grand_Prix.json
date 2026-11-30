@@ -1,0 +1,271 @@
+{
+  "source": "FastF1",
+  "version": 5,
+  "annee": 2026,
+  "grand_prix": "Azerbaijan Grand Prix",
+  "lieu": "Baku",
+  "tours": 51,
+  "base": 105.282,
+  "carburant_s_par_kg": 0.0352,
+  "pneu_reference": "S",
+  "pneus": {
+    "S": {
+      "ecart_vs_reference": 0.0,
+      "usure_par_tour": 0.01,
+      "vie_observee_tours": 29,
+      "tours_mesures": 197
+    },
+    "M": {
+      "ecart_vs_reference": 0.062,
+      "usure_par_tour": 0.0219,
+      "vie_observee_tours": 31,
+      "tours_mesures": 253
+    }
+  },
+  "pneus_trop_peu_de_tours": [],
+  "mise_en_temperature_s": 0.744,
+  "gain_piste_10_premiers_tours_s": 0.62,
+  "air_sale_s": -0.056,
+  "perte_stands": 25.58,
+  "precision_rmse_s": 0.284,
+  "tours_utilises": 450,
+  "tours_air_sale": 226,
+  "pilotes_reference": [
+    "RUS",
+    "VER",
+    "HAD",
+    "LEC",
+    "ANT"
+  ],
+  "neutralisations": {
+    "tours_safety_car": 8,
+    "tours_vsc": 0,
+    "drapeau_rouge": false,
+    "par_tour": "NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNSSSSSSSSNNNNNNNNNNNNN"
+  },
+  "strategies": [
+    {
+      "pilote": "RUS",
+      "position": 1,
+      "equipe": "Mercedes",
+      "relais": [
+        {
+          "c": "M",
+          "len": 31
+        },
+        {
+          "c": "S",
+          "len": 5
+        },
+        {
+          "c": "S",
+          "len": 15
+        }
+      ]
+    },
+    {
+      "pilote": "VER",
+      "position": 2,
+      "equipe": "Red Bull Racing",
+      "relais": [
+        {
+          "c": "M",
+          "len": 31
+        },
+        {
+          "c": "S",
+          "len": 5
+        },
+        {
+          "c": "S",
+          "len": 15
+        }
+      ]
+    },
+    {
+      "pilote": "HAD",
+      "position": 3,
+      "equipe": "Red Bull Racing",
+      "relais": [
+        {
+          "c": "S",
+          "len": 31
+        },
+        {
+          "c": "M",
+          "len": 5
+        },
+        {
+          "c": "M",
+          "len": 15
+        }
+      ]
+    },
+    {
+      "pilote": "LEC",
+      "position": 4,
+      "equipe": "Ferrari",
+      "relais": [
+        {
+          "c": "S",
+          "len": 31
+        },
+        {
+          "c": "M",
+          "len": 5
+        },
+        {
+          "c": "M",
+          "len": 15
+        }
+      ]
+    },
+    {
+      "pilote": "ANT",
+      "position": 5,
+      "equipe": "Mercedes",
+      "relais": [
+        {
+          "c": "M",
+          "len": 30
+        },
+        {
+          "c": "S",
+          "len": 6
+        },
+        {
+          "c": "S",
+          "len": 15
+        }
+      ]
+    },
+    {
+      "pilote": "HAM",
+      "position": 6,
+      "equipe": "Ferrari",
+      "relais": [
+        {
+          "c": "S",
+          "len": 31
+        },
+        {
+          "c": "M",
+          "len": 5
+        },
+        {
+          "c": "M",
+          "len": 15
+        }
+      ]
+    },
+    {
+      "pilote": "LIN",
+      "position": 7,
+      "equipe": "Racing Bulls",
+      "relais": [
+        {
+          "c": "M",
+          "len": 30
+        },
+        {
+          "c": "S",
+          "len": 6
+        },
+        {
+          "c": "S",
+          "len": 15
+        }
+      ]
+    },
+    {
+      "pilote": "OCO",
+      "position": 8,
+      "equipe": "Haas F1 Team",
+      "relais": [
+        {
+          "c": "S",
+          "len": 30
+        },
+        {
+          "c": "M",
+          "len": 6
+        },
+        {
+          "c": "M",
+          "len": 15
+        }
+      ]
+    },
+    {
+      "pilote": "BEA",
+      "position": 9,
+      "equipe": "Haas F1 Team",
+      "relais": [
+        {
+          "c": "S",
+          "len": 30
+        },
+        {
+          "c": "M",
+          "len": 6
+        },
+        {
+          "c": "M",
+          "len": 15
+        }
+      ]
+    },
+    {
+      "pilote": "SAI",
+      "position": 10,
+      "equipe": "Williams",
+      "relais": [
+        {
+          "c": "M",
+          "len": 20
+        },
+        {
+          "c": "S",
+          "len": 10
+        },
+        {
+          "c": "S",
+          "len": 6
+        },
+        {
+          "c": "S",
+          "len": 15
+        }
+      ]
+    }
+  ],
+  "meteo": {
+    "air": 26.3,
+    "piste": 43.0,
+    "pluie": false
+  },
+  "fin_piste_humide": 0,
+  "alertes": [],
+  "remarques": [],
+  "fiable": true,
+  "validation": {
+    "vainqueur": "RUS",
+    "strategies_comparees": 10,
+    "optimum": "S-M",
+    "optimum_tours": [
+      31
+    ],
+    "ecart_vainqueur_s": 28.6,
+    "meilleure_strategie_reelle": "OCO",
+    "ecart_meilleure_reelle_s": 23.63,
+    "rang_vainqueur": 8,
+    "optimum_neutralisations": "S-M",
+    "optimum_tours_neutralisations": [
+      37
+    ],
+    "ecart_vainqueur_s_neutralisations": 18.07,
+    "meilleure_strategie_reelle_neutralisations": "HAD",
+    "ecart_meilleure_reelle_s_neutralisations": 13.07,
+    "rang_vainqueur_neutralisations": 6
+  }
+}

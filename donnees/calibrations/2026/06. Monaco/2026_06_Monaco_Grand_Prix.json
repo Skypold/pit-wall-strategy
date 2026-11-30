@@ -1,0 +1,372 @@
+{
+  "source": "FastF1",
+  "version": 5,
+  "annee": 2026,
+  "grand_prix": "Monaco Grand Prix",
+  "lieu": "Monte Carlo",
+  "tours": 78,
+  "base": 76.547,
+  "carburant_s_par_kg": 0.0074,
+  "pneu_reference": "S",
+  "pneus": {
+    "S": {
+      "ecart_vs_reference": 0.0,
+      "usure_par_tour": 0.005,
+      "vie_observee_tours": 18,
+      "tours_mesures": 83
+    },
+    "M": {
+      "ecart_vs_reference": 0.56,
+      "usure_par_tour": 0.0179,
+      "vie_observee_tours": 47,
+      "tours_mesures": 383
+    },
+    "H": {
+      "ecart_vs_reference": 0.338,
+      "usure_par_tour": 0.005,
+      "vie_observee_tours": 31,
+      "tours_mesures": 123
+    }
+  },
+  "pneus_trop_peu_de_tours": [],
+  "mise_en_temperature_s": 0.633,
+  "gain_piste_10_premiers_tours_s": 1.46,
+  "air_sale_s": 0.742,
+  "perte_stands": 22.42,
+  "precision_rmse_s": 0.466,
+  "tours_utilises": 589,
+  "tours_air_sale": 127,
+  "pilotes_reference": [
+    "ANT",
+    "HAM",
+    "GAS",
+    "HAD",
+    "PIA"
+  ],
+  "neutralisations": {
+    "tours_safety_car": 11,
+    "tours_vsc": 0,
+    "drapeau_rouge": true,
+    "par_tour": "NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNSSSSSSSSRSSNNNNNNNN"
+  },
+  "strategies": [
+    {
+      "pilote": "ANT",
+      "position": 1,
+      "equipe": "Mercedes",
+      "relais": [
+        {
+          "c": "M",
+          "len": 37
+        },
+        {
+          "c": "H",
+          "len": 24
+        },
+        {
+          "c": "S",
+          "len": 5
+        },
+        {
+          "c": "S",
+          "len": 2
+        },
+        {
+          "c": "S",
+          "len": 10
+        }
+      ]
+    },
+    {
+      "pilote": "HAM",
+      "position": 2,
+      "equipe": "Ferrari",
+      "relais": [
+        {
+          "c": "M",
+          "len": 28
+        },
+        {
+          "c": "H",
+          "len": 32
+        },
+        {
+          "c": "S",
+          "len": 1
+        },
+        {
+          "c": "S",
+          "len": 5
+        },
+        {
+          "c": "S",
+          "len": 2
+        },
+        {
+          "c": "S",
+          "len": 10
+        }
+      ]
+    },
+    {
+      "pilote": "GAS",
+      "position": 3,
+      "equipe": "Alpine",
+      "relais": [
+        {
+          "c": "M",
+          "len": 45
+        },
+        {
+          "c": "H",
+          "len": 15
+        },
+        {
+          "c": "H",
+          "len": 6
+        },
+        {
+          "c": "H",
+          "len": 2
+        },
+        {
+          "c": "S",
+          "len": 10
+        }
+      ]
+    },
+    {
+      "pilote": "HAD",
+      "position": 4,
+      "equipe": "Red Bull Racing",
+      "relais": [
+        {
+          "c": "M",
+          "len": 32
+        },
+        {
+          "c": "H",
+          "len": 28
+        },
+        {
+          "c": "H",
+          "len": 6
+        },
+        {
+          "c": "H",
+          "len": 2
+        },
+        {
+          "c": "S",
+          "len": 10
+        }
+      ]
+    },
+    {
+      "pilote": "PIA",
+      "position": 5,
+      "equipe": "McLaren",
+      "relais": [
+        {
+          "c": "M",
+          "len": 48
+        },
+        {
+          "c": "H",
+          "len": 11
+        },
+        {
+          "c": "S",
+          "len": 1
+        },
+        {
+          "c": "S",
+          "len": 6
+        },
+        {
+          "c": "S",
+          "len": 2
+        },
+        {
+          "c": "S",
+          "len": 10
+        }
+      ]
+    },
+    {
+      "pilote": "LAW",
+      "position": 6,
+      "equipe": "Racing Bulls",
+      "relais": [
+        {
+          "c": "M",
+          "len": 44
+        },
+        {
+          "c": "S",
+          "len": 16
+        },
+        {
+          "c": "S",
+          "len": 6
+        },
+        {
+          "c": "S",
+          "len": 2
+        },
+        {
+          "c": "S",
+          "len": 10
+        }
+      ]
+    },
+    {
+      "pilote": "LIN",
+      "position": 7,
+      "equipe": "Racing Bulls",
+      "relais": [
+        {
+          "c": "M",
+          "len": 59
+        },
+        {
+          "c": "M",
+          "len": 6
+        },
+        {
+          "c": "M",
+          "len": 2
+        },
+        {
+          "c": "S",
+          "len": 1
+        },
+        {
+          "c": "S",
+          "len": 10
+        }
+      ]
+    },
+    {
+      "pilote": "ALB",
+      "position": 8,
+      "equipe": "Williams",
+      "relais": [
+        {
+          "c": "M",
+          "len": 43
+        },
+        {
+          "c": "S",
+          "len": 16
+        },
+        {
+          "c": "S",
+          "len": 6
+        },
+        {
+          "c": "S",
+          "len": 2
+        },
+        {
+          "c": "S",
+          "len": 1
+        },
+        {
+          "c": "S",
+          "len": 10
+        }
+      ]
+    },
+    {
+      "pilote": "HUL",
+      "position": 9,
+      "equipe": "Audi",
+      "relais": [
+        {
+          "c": "M",
+          "len": 12
+        },
+        {
+          "c": "H",
+          "len": 46
+        },
+        {
+          "c": "H",
+          "len": 1
+        },
+        {
+          "c": "H",
+          "len": 6
+        },
+        {
+          "c": "H",
+          "len": 2
+        },
+        {
+          "c": "S",
+          "len": 1
+        },
+        {
+          "c": "S",
+          "len": 10
+        }
+      ]
+    },
+    {
+      "pilote": "OCO",
+      "position": 10,
+      "equipe": "Haas F1 Team",
+      "relais": [
+        {
+          "c": "M",
+          "len": 9
+        },
+        {
+          "c": "H",
+          "len": 50
+        },
+        {
+          "c": "H",
+          "len": 6
+        },
+        {
+          "c": "H",
+          "len": 2
+        },
+        {
+          "c": "S",
+          "len": 1
+        },
+        {
+          "c": "S",
+          "len": 10
+        }
+      ]
+    }
+  ],
+  "meteo": {
+    "air": 23.7,
+    "piste": 38.5,
+    "pluie": false
+  },
+  "fin_piste_humide": 0,
+  "alertes": [
+    "effet carburant hors des valeurs habituelles (0.007 s/kg, attendu 0,01 à 0,06)"
+  ],
+  "remarques": [],
+  "fiable": false,
+  "validation": {
+    "vainqueur": "ANT",
+    "strategies_comparees": 10,
+    "optimum": "S-H",
+    "optimum_tours": [
+      27
+    ],
+    "ecart_vainqueur_s": 74.05,
+    "meilleure_strategie_reelle": "HAD",
+    "ecart_meilleure_reelle_s": 72.79,
+    "rang_vainqueur": 2,
+    "avec_neutralisations": "non calculé : drapeau rouge (changement de pneus gratuit)"
+  }
+}

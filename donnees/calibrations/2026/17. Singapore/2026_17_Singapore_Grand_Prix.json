@@ -1,0 +1,241 @@
+{
+  "source": "FastF1",
+  "version": 5,
+  "annee": 2026,
+  "grand_prix": "Singapore Grand Prix",
+  "lieu": "Marina Bay",
+  "tours": 62,
+  "base": 94.718,
+  "carburant_s_par_kg": 0.0315,
+  "pneu_reference": "S",
+  "pneus": {
+    "S": {
+      "ecart_vs_reference": 0.0,
+      "usure_par_tour": 0.0699,
+      "vie_observee_tours": 44,
+      "tours_mesures": 370
+    },
+    "M": {
+      "ecart_vs_reference": 0.548,
+      "usure_par_tour": 0.0556,
+      "vie_observee_tours": 37,
+      "tours_mesures": 298
+    }
+  },
+  "pneus_trop_peu_de_tours": [],
+  "mise_en_temperature_s": 0.218,
+  "gain_piste_10_premiers_tours_s": 1.19,
+  "air_sale_s": 0.284,
+  "perte_stands": 23.74,
+  "precision_rmse_s": 0.367,
+  "tours_utilises": 668,
+  "tours_air_sale": 153,
+  "pilotes_reference": [
+    "VER",
+    "LEC",
+    "ANT",
+    "NOR",
+    "PIA"
+  ],
+  "neutralisations": {
+    "tours_safety_car": 0,
+    "tours_vsc": 4,
+    "drapeau_rouge": false,
+    "par_tour": "NNNNNNNVVNNNNNNNNNNNNNNNNNNNNNNNNNNNNNVVNNNNNNNNNNNNNNNNNNNNNN"
+  },
+  "strategies": [
+    {
+      "pilote": "VER",
+      "position": 1,
+      "equipe": "Red Bull Racing",
+      "relais": [
+        {
+          "c": "S",
+          "len": 32
+        },
+        {
+          "c": "M",
+          "len": 30
+        }
+      ]
+    },
+    {
+      "pilote": "LEC",
+      "position": 2,
+      "equipe": "Ferrari",
+      "relais": [
+        {
+          "c": "S",
+          "len": 24
+        },
+        {
+          "c": "M",
+          "len": 15
+        },
+        {
+          "c": "S",
+          "len": 23
+        }
+      ]
+    },
+    {
+      "pilote": "ANT",
+      "position": 3,
+      "equipe": "Mercedes",
+      "relais": [
+        {
+          "c": "S",
+          "len": 23
+        },
+        {
+          "c": "M",
+          "len": 16
+        },
+        {
+          "c": "S",
+          "len": 23
+        }
+      ]
+    },
+    {
+      "pilote": "NOR",
+      "position": 4,
+      "equipe": "McLaren",
+      "relais": [
+        {
+          "c": "S",
+          "len": 32
+        },
+        {
+          "c": "M",
+          "len": 30
+        }
+      ]
+    },
+    {
+      "pilote": "PIA",
+      "position": 5,
+      "equipe": "McLaren",
+      "relais": [
+        {
+          "c": "S",
+          "len": 33
+        },
+        {
+          "c": "M",
+          "len": 8
+        },
+        {
+          "c": "S",
+          "len": 21
+        }
+      ]
+    },
+    {
+      "pilote": "HAM",
+      "position": 6,
+      "equipe": "Ferrari",
+      "relais": [
+        {
+          "c": "M",
+          "len": 18
+        },
+        {
+          "c": "S",
+          "len": 44
+        }
+      ]
+    },
+    {
+      "pilote": "LAW",
+      "position": 7,
+      "equipe": "Racing Bulls",
+      "relais": [
+        {
+          "c": "S",
+          "len": 31
+        },
+        {
+          "c": "M",
+          "len": 31
+        }
+      ]
+    },
+    {
+      "pilote": "HUL",
+      "position": 8,
+      "equipe": "Audi",
+      "relais": [
+        {
+          "c": "M",
+          "len": 30
+        },
+        {
+          "c": "S",
+          "len": 32
+        }
+      ]
+    },
+    {
+      "pilote": "RUS",
+      "position": 9,
+      "equipe": "Mercedes",
+      "relais": [
+        {
+          "c": "M",
+          "len": 39
+        },
+        {
+          "c": "S",
+          "len": 23
+        }
+      ]
+    },
+    {
+      "pilote": "HAD",
+      "position": 10,
+      "equipe": "Red Bull Racing",
+      "relais": [
+        {
+          "c": "M",
+          "len": 33
+        },
+        {
+          "c": "S",
+          "len": 29
+        }
+      ]
+    }
+  ],
+  "meteo": {
+    "air": 30.4,
+    "piste": 42.4,
+    "pluie": false
+  },
+  "fin_piste_humide": 0,
+  "alertes": [],
+  "remarques": [],
+  "fiable": true,
+  "validation": {
+    "vainqueur": "VER",
+    "strategies_comparees": 10,
+    "optimum": "S-S-M",
+    "optimum_tours": [
+      22,
+      44
+    ],
+    "ecart_vainqueur_s": 0.89,
+    "meilleure_strategie_reelle": "ANT",
+    "ecart_meilleure_reelle_s": 0.14,
+    "rang_vainqueur": 3,
+    "optimum_neutralisations": "M-S-S",
+    "optimum_tours_neutralisations": [
+      8,
+      39
+    ],
+    "ecart_vainqueur_s_neutralisations": 14.59,
+    "meilleure_strategie_reelle_neutralisations": "ANT",
+    "ecart_meilleure_reelle_s_neutralisations": 4.78,
+    "rang_vainqueur_neutralisations": 6
+  }
+}

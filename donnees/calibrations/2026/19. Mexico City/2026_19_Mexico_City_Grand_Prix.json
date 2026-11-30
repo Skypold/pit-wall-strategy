@@ -1,0 +1,276 @@
+{
+  "source": "FastF1",
+  "version": 5,
+  "annee": 2026,
+  "grand_prix": "Mexico City Grand Prix",
+  "lieu": "Mexico City",
+  "tours": 71,
+  "base": 80.008,
+  "carburant_s_par_kg": 0.012,
+  "pneu_reference": "S",
+  "pneus": {
+    "S": {
+      "ecart_vs_reference": 0.0,
+      "usure_par_tour": 0.0291,
+      "vie_observee_tours": 42,
+      "tours_mesures": 326
+    },
+    "M": {
+      "ecart_vs_reference": 0.095,
+      "usure_par_tour": 0.0323,
+      "vie_observee_tours": 37,
+      "tours_mesures": 216
+    }
+  },
+  "pneus_trop_peu_de_tours": [],
+  "mise_en_temperature_s": -0.177,
+  "gain_piste_10_premiers_tours_s": 0.67,
+  "air_sale_s": 0.298,
+  "perte_stands": 23.24,
+  "precision_rmse_s": 0.246,
+  "tours_utilises": 542,
+  "tours_air_sale": 137,
+  "pilotes_reference": [
+    "VER",
+    "HAM",
+    "ANT",
+    "LEC",
+    "NOR"
+  ],
+  "neutralisations": {
+    "tours_safety_car": 3,
+    "tours_vsc": 2,
+    "drapeau_rouge": true,
+    "par_tour": "NNNNNNVVNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNSRSNNNNNNNNNN"
+  },
+  "strategies": [
+    {
+      "pilote": "VER",
+      "position": 1,
+      "equipe": "Red Bull Racing",
+      "relais": [
+        {
+          "c": "M",
+          "len": 27
+        },
+        {
+          "c": "S",
+          "len": 18
+        },
+        {
+          "c": "S",
+          "len": 11
+        }
+      ]
+    },
+    {
+      "pilote": "HAM",
+      "position": 2,
+      "equipe": "Ferrari",
+      "relais": [
+        {
+          "c": "S",
+          "len": 28
+        },
+        {
+          "c": "M",
+          "len": 16
+        },
+        {
+          "c": "S",
+          "len": 1
+        },
+        {
+          "c": "S",
+          "len": 11
+        }
+      ]
+    },
+    {
+      "pilote": "ANT",
+      "position": 3,
+      "equipe": "Mercedes",
+      "relais": [
+        {
+          "c": "S",
+          "len": 43
+        },
+        {
+          "c": "M",
+          "len": 2
+        },
+        {
+          "c": "S",
+          "len": 11
+        }
+      ]
+    },
+    {
+      "pilote": "LEC",
+      "position": 4,
+      "equipe": "Ferrari",
+      "relais": [
+        {
+          "c": "S",
+          "len": 27
+        },
+        {
+          "c": "M",
+          "len": 18
+        },
+        {
+          "c": "S",
+          "len": 11
+        }
+      ]
+    },
+    {
+      "pilote": "NOR",
+      "position": 5,
+      "equipe": "McLaren",
+      "relais": [
+        {
+          "c": "S",
+          "len": 39
+        },
+        {
+          "c": "M",
+          "len": 6
+        },
+        {
+          "c": "S",
+          "len": 11
+        }
+      ]
+    },
+    {
+      "pilote": "RUS",
+      "position": 6,
+      "equipe": "Mercedes",
+      "relais": [
+        {
+          "c": "S",
+          "len": 33
+        },
+        {
+          "c": "M",
+          "len": 11
+        },
+        {
+          "c": "S",
+          "len": 1
+        },
+        {
+          "c": "S",
+          "len": 11
+        }
+      ]
+    },
+    {
+      "pilote": "LIN",
+      "position": 7,
+      "equipe": "Racing Bulls",
+      "relais": [
+        {
+          "c": "S",
+          "len": 35
+        },
+        {
+          "c": "M",
+          "len": 10
+        },
+        {
+          "c": "S",
+          "len": 11
+        }
+      ]
+    },
+    {
+      "pilote": "PIA",
+      "position": 8,
+      "equipe": "McLaren",
+      "relais": [
+        {
+          "c": "S",
+          "len": 26
+        },
+        {
+          "c": "M",
+          "len": 18
+        },
+        {
+          "c": "S",
+          "len": 1
+        },
+        {
+          "c": "S",
+          "len": 11
+        }
+      ]
+    },
+    {
+      "pilote": "COL",
+      "position": 9,
+      "equipe": "Alpine",
+      "relais": [
+        {
+          "c": "M",
+          "len": 34
+        },
+        {
+          "c": "S",
+          "len": 11
+        },
+        {
+          "c": "S",
+          "len": 11
+        }
+      ]
+    },
+    {
+      "pilote": "GAS",
+      "position": 10,
+      "equipe": "Alpine",
+      "relais": [
+        {
+          "c": "S",
+          "len": 17
+        },
+        {
+          "c": "M",
+          "len": 27
+        },
+        {
+          "c": "S",
+          "len": 1
+        },
+        {
+          "c": "S",
+          "len": 11
+        }
+      ]
+    }
+  ],
+  "meteo": {
+    "air": 24.2,
+    "piste": 41.2,
+    "pluie": false
+  },
+  "fin_piste_humide": 0,
+  "alertes": [],
+  "remarques": [],
+  "fiable": true,
+  "validation": {
+    "vainqueur": "VER",
+    "strategies_comparees": 10,
+    "optimum": "M-S",
+    "optimum_tours": [
+      32
+    ],
+    "ecart_vainqueur_s": 10.43,
+    "meilleure_strategie_reelle": "LEC",
+    "ecart_meilleure_reelle_s": 8.94,
+    "rang_vainqueur": 2,
+    "avec_neutralisations": "non calculé : drapeau rouge (changement de pneus gratuit)"
+  }
+}

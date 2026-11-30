@@ -1,0 +1,7 @@
+# Environnement Python et données téléchargées (recréés par 1_installer.bat et les scripts)
+.venv/
+donnees/cache/
+__pycache__/
+# Fichiers de travail
+_maj.tgz
+**/OBSOLETE_*
