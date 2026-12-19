@@ -1,5 +1,7 @@
 # Pit Wall Strategy
 
+[![live demo](https://img.shields.io/badge/live-demo-e10600?style=flat-square)](https://skypold.github.io/pit-wall-strategy/) ![MIT](https://img.shields.io/badge/licence-MIT-blue?style=flat-square) ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white) [![FastF1](https://img.shields.io/badge/data-FastF1-ff8000?style=flat-square)](https://github.com/theOehrly/Fast-F1) ![No build](https://img.shields.io/badge/HTML-single%20file%2C%20no%20build-555?style=flat-square)
+
 **An F1 race strategy simulator, calibrated on every race of the 2026 season with real timing data.**
 
 Personal project by Paul-Émile Ducatel, industrial engineer (EILCO). The app is in French; this page summarises the method and results in English. Version française : [LISEZMOI.md](LISEZMOI.md).
@@ -78,3 +80,14 @@ lap time = driver level + compound offset + compound wear × tyre age
 ## Data and licence
 
 Timing data via FastF1. This project is not affiliated with Formula 1, the FIA or any team. Code under the MIT licence.
+
+<!-- portfolio -->
+## Other F1 projects
+
+- [Race Engineer](https://github.com/Skypold/f1-race-engineer) · 2026 session replay, pit stops, strategy and analyst
+- [Prediction from free practice](https://github.com/Skypold/f1-prediction-essais-libres) · qualifying and race prediction from FP1–FP3 (in French)
+- [Braking Lab](https://github.com/Skypold/f1-braking-lab) · two drivers' braking compared corner by corner
+- [Twin Garage](https://github.com/Skypold/f1-twin-garage) · 3D garage for an F1 2026 digital twin
+- [Ride Height vs Plank Wear](https://github.com/Skypold/f1-ride-height-plank) · ground effect, ride height and plank wear model
+- [PU Thermal Efficiency](https://github.com/Skypold/f1-pu-thermal-efficiency) · what one point of ICE efficiency is worth
+- [Pit Wall Télémétrie](https://github.com/Skypold/pitwall-releases) · simracing telemetry app for AC EVO, F1 25 and Forza Horizon 6
